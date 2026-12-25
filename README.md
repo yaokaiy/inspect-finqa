@@ -50,6 +50,10 @@ uv sync --python 3.12
 uv run inspect eval finqa/finqa --model mockllm/model --limit 3  # downloads the data, needs no API key
 ```
 
+Run the same command with `--limit 1` first if you want a quick smoke test
+before trying a hosted model.
+
+
 The model provider's SDK is not a dependency of this package. Both commands
 below add the OpenAI Python package with `--with openai`. The first needs
 `OPENAI_API_KEY`; the second needs a local Ollama server and
